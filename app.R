@@ -16,11 +16,11 @@ conditions <- jsonlite::read_json("results/conditions.json")
 
 # Connexion aux algorithmes et affichage dans Shiny.
 source("R/python_connection.R", local = TRUE, encoding = "UTF-8")
+racine <- getwd()
+pont <- connexion(racine)
 source("R/helpers.R", local = TRUE, encoding = "UTF-8")
 source("R/ui.R", local = TRUE, encoding = "UTF-8")
 source("R/server.R", local = TRUE, encoding = "UTF-8")
 
-racine <- getwd()
-pont <- connexion(racine)
 ui <- interface(pont$get_available_instances())
 shinyApp(ui = ui, server = serveur)
