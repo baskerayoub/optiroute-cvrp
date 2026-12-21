@@ -1,4 +1,4 @@
-FROM rocker/shiny:latest
+FROM rocker/shiny-verse:latest
 
 ENV DEBIAN_FRONTEND=noninteractive \
     PYTHONUTF8=1 \
