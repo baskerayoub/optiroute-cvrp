@@ -1,3 +1,5 @@
+FROM python:3.14-slim AS python
+
 FROM rocker/shiny-verse:latest
 
 ENV DEBIAN_FRONTEND=noninteractive \
@@ -5,9 +7,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     RETICULATE_PYTHON=/opt/optiroute/.venv/bin/python \
     PORT=3838
 
-RUN apt-get update \
-    && apt-get install -y --no-install-recommends python3 python3-venv python3-pip \
-    && rm -rf /var/lib/apt/lists/*
+COPY --from=python /usr/local /usr/local
 
 WORKDIR /opt/optiroute
 COPY . .
