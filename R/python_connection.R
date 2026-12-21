@@ -3,11 +3,12 @@ connexion <- function(racine = getwd()) {
   relatif <- if (.Platform$OS.type == "windows") ".venv/Scripts/python.exe" else ".venv/bin/python"
   exe <- file.path(racine, relatif)
   if (!file.exists(exe)) stop("Environnement Python absent. Exécutez setup_windows.bat.")
-  exe <- normalizePath(exe, winslash = "/", mustWork = TRUE)
+  exe <- gsub("\\\\", "/", path.expand(exe))
   Sys.setenv(RETICULATE_PYTHON = exe, PYTHONUTF8 = "1")
   reticulate::use_python(exe, required = TRUE)
-  actif <- normalizePath(reticulate::py_config()$python, winslash = "/")
-  if (tolower(actif) != tolower(exe)) stop("Redémarrez la session R pour changer de Python.")
+  configuration <- reticulate::py_config()
+  actif <- gsub("\\\\", "/", path.expand(configuration$python))
+  if (tolower(normalizePath(actif, winslash = "/")) != tolower(normalizePath(exe, winslash = "/"))) stop("Redémarrez la session R pour changer de Python.")
   reticulate::import_from_path("python.shiny_bridge", path = racine, convert = TRUE)
 }
 

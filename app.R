@@ -1,5 +1,12 @@
 # OptiRoute | Lancer avec Run App depuis le dossier CVRP_Project.
 # Sous Windows, conserver les accents et les chemins en arabe.
+racine_initiale <- getwd()
+python_initial <- if (.Platform$OS.type == "windows") ".venv/Scripts/python.exe" else ".venv/bin/python"
+python_initial <- file.path(racine_initiale, python_initial)
+if (file.exists(python_initial)) {
+  Sys.setenv(RETICULATE_PYTHON = gsub("\\\\", "/", path.expand(python_initial)), PYTHONUTF8 = "1")
+  reticulate::py_config()
+}
 if (.Platform$OS.type == "windows") {
   Sys.setenv(LC_ALL = "French_France.UTF-8")
   if (!l10n_info()[["UTF-8"]]) Sys.setlocale("LC_CTYPE", "French_France.UTF-8")
