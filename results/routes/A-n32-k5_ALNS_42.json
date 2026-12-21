@@ -1,0 +1,134 @@
+{
+  "routes": [
+    [
+      0,
+      24,
+      30,
+      0
+    ],
+    [
+      0,
+      26,
+      3,
+      2,
+      17,
+      19,
+      31,
+      21,
+      0
+    ],
+    [
+      0,
+      14,
+      18,
+      22,
+      9,
+      8,
+      11,
+      4,
+      28,
+      23,
+      6,
+      0
+    ],
+    [
+      0,
+      16,
+      7,
+      13,
+      1,
+      12,
+      0
+    ],
+    [
+      0,
+      27,
+      29,
+      15,
+      10,
+      25,
+      5,
+      20,
+      0
+    ]
+  ],
+  "vehicules": 5,
+  "charges": [
+    38,
+    93,
+    98,
+    90,
+    91
+  ],
+  "distances": [
+    65,
+    201,
+    254,
+    112,
+    195
+  ],
+  "distance": 827,
+  "realisable": true,
+  "seed": 42,
+  "ameliorations": 3,
+  "operateurs": [
+    {
+      "famille": "Retrait",
+      "nom": "Aléatoire",
+      "poids": 0.9842183010407924,
+      "selections": 170
+    },
+    {
+      "famille": "Retrait",
+      "nom": "Coût marginal",
+      "poids": 0.8800859688394536,
+      "selections": 135
+    },
+    {
+      "famille": "Retrait",
+      "nom": "Proximité",
+      "poids": 0.7579963418955002,
+      "selections": 141
+    },
+    {
+      "famille": "Insertion",
+      "nom": "Gloutonne",
+      "poids": 0.4842878129267869,
+      "selections": 99
+    },
+    {
+      "famille": "Insertion",
+      "nom": "Regret 2",
+      "poids": 1.009946034262248,
+      "selections": 184
+    },
+    {
+      "famille": "Insertion",
+      "nom": "Regret 3",
+      "poids": 0.9707516155071299,
+      "selections": 163
+    }
+  ],
+  "incomplets": 0,
+  "iterations_effectuees": 446,
+  "statut": "STAGNATION",
+  "preuve": false,
+  "reparation": "Aucune",
+  "instance": "A-n32-k5",
+  "algorithme": "ALNS",
+  "temps_s": 0.18203260000154842,
+  "memoire_mo": 46.538752,
+  "rss_initial_mo": 46.088192,
+  "reference": 784,
+  "gap_pct": 5.48469387755102,
+  "parametres": {
+    "iterations": 600,
+    "seed": 42,
+    "temperature": 12.0,
+    "refroidissement": 0.993,
+    "retrait": 0.16,
+    "reaction": 0.25,
+    "patience": 350
+  },
+  "fichier": "A-n32-k5_ALNS_42"
+}

@@ -1,0 +1,86 @@
+{
+  "nb_fusions": 26,
+  "nb_standard": 5,
+  "reparation": "Aucune",
+  "preuve": false,
+  "statut": "REALISABLE",
+  "routes": [
+    [
+      0,
+      12,
+      1,
+      13,
+      7,
+      16,
+      0
+    ],
+    [
+      0,
+      23,
+      2,
+      3,
+      17,
+      19,
+      31,
+      21,
+      0
+    ],
+    [
+      0,
+      14,
+      22,
+      9,
+      8,
+      11,
+      4,
+      28,
+      18,
+      6,
+      26,
+      0
+    ],
+    [
+      0,
+      24,
+      30,
+      0
+    ],
+    [
+      0,
+      27,
+      29,
+      15,
+      10,
+      25,
+      5,
+      20,
+      0
+    ]
+  ],
+  "vehicules": 5,
+  "charges": [
+    90,
+    99,
+    92,
+    38,
+    91
+  ],
+  "distances": [
+    112,
+    212,
+    258,
+    65,
+    195
+  ],
+  "distance": 842,
+  "realisable": true,
+  "instance": "A-n32-k5",
+  "algorithme": "Clarke-Wright",
+  "temps_s": 0.0012635000020964071,
+  "memoire_mo": 46.403584,
+  "rss_initial_mo": 46.096384,
+  "reference": 784,
+  "gap_pct": 7.3979591836734695,
+  "parametres": {},
+  "fichier": "A-n32-k5_Clarke-Wright"
+}

@@ -1,0 +1,12 @@
+.venv/
+.pytest_cache/
+.git/
+.gitignore
+results/sessions/
+results/campagnes/
+*.pyc
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/
+documentation/soutenance.pdf

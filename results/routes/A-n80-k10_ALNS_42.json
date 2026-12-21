@@ -1,0 +1,212 @@
+{
+  "routes": [
+    [
+      0,
+      40,
+      21,
+      1,
+      13,
+      0
+    ],
+    [
+      0,
+      30,
+      6,
+      24,
+      8,
+      37,
+      2,
+      34,
+      11,
+      0
+    ],
+    [
+      0,
+      62,
+      23,
+      63,
+      10,
+      7,
+      0
+    ],
+    [
+      0,
+      71,
+      14,
+      48,
+      18,
+      79,
+      28,
+      52,
+      0
+    ],
+    [
+      0,
+      12,
+      44,
+      5,
+      29,
+      74,
+      3,
+      77,
+      36,
+      0
+    ],
+    [
+      0,
+      33,
+      15,
+      41,
+      47,
+      19,
+      26,
+      35,
+      65,
+      69,
+      56,
+      55,
+      9,
+      54,
+      72,
+      70,
+      0
+    ],
+    [
+      0,
+      60,
+      31,
+      20,
+      75,
+      57,
+      61,
+      16,
+      43,
+      68,
+      78,
+      0
+    ],
+    [
+      0,
+      42,
+      53,
+      67,
+      66,
+      38,
+      73,
+      49,
+      0
+    ],
+    [
+      0,
+      51,
+      39,
+      64,
+      46,
+      25,
+      59,
+      27,
+      17,
+      0
+    ],
+    [
+      0,
+      76,
+      50,
+      45,
+      22,
+      4,
+      32,
+      58,
+      0
+    ]
+  ],
+  "vehicules": 10,
+  "charges": [
+    62,
+    100,
+    92,
+    97,
+    99,
+    100,
+    99,
+    100,
+    99,
+    94
+  ],
+  "distances": [
+    84,
+    207,
+    145,
+    191,
+    138,
+    303,
+    227,
+    121,
+    187,
+    194
+  ],
+  "distance": 1797,
+  "realisable": true,
+  "seed": 42,
+  "ameliorations": 7,
+  "operateurs": [
+    {
+      "famille": "Retrait",
+      "nom": "Aléatoire",
+      "poids": 1.032635174338619,
+      "selections": 219
+    },
+    {
+      "famille": "Retrait",
+      "nom": "Coût marginal",
+      "poids": 0.9902747041938759,
+      "selections": 206
+    },
+    {
+      "famille": "Retrait",
+      "nom": "Proximité",
+      "poids": 0.4703627454794626,
+      "selections": 175
+    },
+    {
+      "famille": "Insertion",
+      "nom": "Gloutonne",
+      "poids": 0.05,
+      "selections": 53
+    },
+    {
+      "famille": "Insertion",
+      "nom": "Regret 2",
+      "poids": 0.8757519807409588,
+      "selections": 273
+    },
+    {
+      "famille": "Insertion",
+      "nom": "Regret 3",
+      "poids": 0.9102778921895807,
+      "selections": 274
+    }
+  ],
+  "incomplets": 0,
+  "iterations_effectuees": 600,
+  "statut": "ITERATIONS",
+  "preuve": false,
+  "reparation": "Aucune",
+  "instance": "A-n80-k10",
+  "algorithme": "ALNS",
+  "temps_s": 0.9514763000042876,
+  "memoire_mo": 47.136768,
+  "rss_initial_mo": 46.40768,
+  "reference": 1763,
+  "gap_pct": 1.9285309132161088,
+  "parametres": {
+    "iterations": 600,
+    "seed": 42,
+    "temperature": 12.0,
+    "refroidissement": 0.993,
+    "retrait": 0.16,
+    "reaction": 0.25,
+    "patience": 350
+  },
+  "fichier": "A-n80-k10_ALNS_42"
+}

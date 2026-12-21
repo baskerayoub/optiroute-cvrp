@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-18T23:01:01.305268+00:00",
+  "machine": {
+    "cpu": "AMD Ryzen 7 PRO 5850U with Radeon Graphics",
+    "coeurs_logiques": 16,
+    "ram_go": 16.442781696,
+    "ram_disponible_go": 6.14086656,
+    "systeme": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "R": "Rscript (R) version 4.6.1 (2026-06-24)",
+    "SCIP": "10.0.2",
+    "bibliotheques": {
+      "numpy": "2.5.5",
+      "pyscipopt": "6.3.0",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    }
+  },
+  "scip": {
+    "time_limit": 20.0,
+    "gap": 0.0,
+    "threads": 1,
+    "seed": 42
+  },
+  "alns": {
+    "iterations": 600,
+    "seed": 42,
+    "temperature": 12.0,
+    "refroidissement": 0.993,
+    "retrait": 0.16,
+    "reaction": 0.25,
+    "patience": 350
+  },
+  "runs": 10
+}

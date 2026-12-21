@@ -1,0 +1,95 @@
+{
+  "statut": "TIME_LIMIT",
+  "preuve": false,
+  "amorce": true,
+  "borne": 732.5122009231005,
+  "noeuds": 1,
+  "temps_scip": 20.0,
+  "incumbent": 842.0,
+  "gap_scip_pct": 14.946890842080807,
+  "routes": [
+    [
+      0,
+      12,
+      1,
+      13,
+      7,
+      16,
+      0
+    ],
+    [
+      0,
+      14,
+      22,
+      9,
+      8,
+      11,
+      4,
+      28,
+      18,
+      6,
+      26,
+      0
+    ],
+    [
+      0,
+      23,
+      2,
+      3,
+      17,
+      19,
+      31,
+      21,
+      0
+    ],
+    [
+      0,
+      24,
+      30,
+      0
+    ],
+    [
+      0,
+      27,
+      29,
+      15,
+      10,
+      25,
+      5,
+      20,
+      0
+    ]
+  ],
+  "distance": 842,
+  "vehicules": 5,
+  "realisable": true,
+  "solution": "VALIDEE",
+  "charges": [
+    90,
+    92,
+    99,
+    38,
+    91
+  ],
+  "distances": [
+    112,
+    258,
+    212,
+    65,
+    195
+  ],
+  "instance": "A-n32-k5",
+  "algorithme": "Branch-and-Cut",
+  "temps_s": 20.05270900001051,
+  "memoire_mo": 179.748864,
+  "rss_initial_mo": 46.067712,
+  "reference": 784,
+  "gap_pct": 7.3979591836734695,
+  "parametres": {
+    "time_limit": 20.0,
+    "gap": 0.0,
+    "threads": 1,
+    "seed": 42
+  },
+  "fichier": "A-n32-k5_Branch-and-Cut"
+}

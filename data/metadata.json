@@ -1,0 +1,50 @@
+[
+  {
+    "instance": "A-n32-k5",
+    "type": "CVRP",
+    "dimension": 32,
+    "clients": 31,
+    "vehicules": 5,
+    "flotte": "fixe",
+    "capacite": 100,
+    "demande": 410,
+    "reference": 784,
+    "optimum_prouve": true,
+    "distance": "EUC_2D",
+    "depot_vrp": 1,
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/plot/4",
+    "date": "2026-12-18"
+  },
+  {
+    "instance": "A-n80-k10",
+    "type": "CVRP",
+    "dimension": 80,
+    "clients": 79,
+    "vehicules": 10,
+    "flotte": "fixe",
+    "capacite": 100,
+    "demande": 942,
+    "reference": 1763,
+    "optimum_prouve": true,
+    "distance": "EUC_2D",
+    "depot_vrp": 1,
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/plot/31",
+    "date": "2026-12-18"
+  },
+  {
+    "instance": "M-n151-k12",
+    "type": "CVRP",
+    "dimension": 151,
+    "clients": 150,
+    "vehicules": 12,
+    "flotte": "fixe",
+    "capacite": 200,
+    "demande": 2235,
+    "reference": 1015,
+    "optimum_prouve": true,
+    "distance": "EUC_2D",
+    "depot_vrp": 1,
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/plot/72",
+    "date": "2026-12-18"
+  }
+]

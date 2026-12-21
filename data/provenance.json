@@ -1,0 +1,26 @@
+{
+  "A-n32-k5.vrp": {
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/download/instance/4",
+    "date": "2026-12-18"
+  },
+  "A-n32-k5.sol": {
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/download/bks/4",
+    "date": "2026-12-18"
+  },
+  "A-n80-k10.vrp": {
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/download/instance/31",
+    "date": "2026-12-18"
+  },
+  "A-n80-k10.sol": {
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/download/bks/31",
+    "date": "2026-12-18"
+  },
+  "M-n151-k12.vrp": {
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/download/instance/72",
+    "date": "2026-12-18"
+  },
+  "M-n151-k12.sol": {
+    "source": "https://galgos.inf.puc-rio.br/cvrplib/en/download/bks/72",
+    "date": "2026-12-18"
+  }
+}
