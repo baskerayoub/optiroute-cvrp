@@ -20,11 +20,11 @@ Remplacer `USERNAME/REPOSITORY` par le dépôt réel.
 Démarrer Docker Desktop, puis depuis `CVRP_Project`.
 
 ```powershell
-docker build -t USERNAME/optiroute-cvrp:latest .
-docker run --rm -p 3838:3838 -e PORT=3838 USERNAME/optiroute-cvrp:latest
+docker build -t USERNAME/optiroute-cvrp .
+docker run --rm -p 10000:10000 USERNAME/optiroute-cvrp
 ```
 
-Ouvrir `http://localhost:3838`.
+Ouvrir `http://localhost:10000`.
 
 ## 3. Docker Hub
 
