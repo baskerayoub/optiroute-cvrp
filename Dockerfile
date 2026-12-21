@@ -10,12 +10,14 @@ ENV DEBIAN_FRONTEND=noninteractive \
 COPY --from=python /usr/local /usr/local
 
 WORKDIR /opt/optiroute
-COPY . .
+COPY requirements.txt install_packages.R ./
 
 RUN python3 -m venv .venv \
     && .venv/bin/python -m pip install --no-cache-dir --upgrade pip \
     && .venv/bin/python -m pip install --no-cache-dir -r requirements.txt \
     && Rscript install_packages.R
+
+COPY . .
 
 EXPOSE 3838
 
