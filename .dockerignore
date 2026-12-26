@@ -1,6 +1,7 @@
 .venv/
 .pytest_cache/
 .git/
+.work/
 .gitignore
 results/sessions/
 results/campagnes/
